@@ -4,5 +4,5 @@ author: "Green"
 main: "mindustrymod.MindustryMod"
 description: "A Mindustry Java Mod"
 version: 1.1
-minGameVersion: 154
+minGameVersion: 160.9
 java: true
